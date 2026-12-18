@@ -1,0 +1,6 @@
+{
+  "name": "이 상황엔 어떤 조사?",
+  "description": "대화 맥락 속에서 한국어 보조사와 조사의 뉘앙스 차이를 익히는 상황 기반 학습 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
